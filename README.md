@@ -1,5 +1,8 @@
 # ⚡ Awesome Free Developer & AI Infrastructure (2026)
 
+> **Institutional Intelligence & Automation Toolkits:** Need 2026 AI Infrastructure CAPEX models, AI Red-Teaming security audits, or turnkey Solopreneur OS templates? Explore **[CariDuid Sovereign Intelligence](https://dhaulagani.github.io/sovereign-intelligence/)** *(Instant PayPal or Base USDC fulfillment)*.
+
+
 > **A verified, live-monitored directory of high-generosity free tiers, serverless databases, AI inference APIs, and cloud credits.**
 > *Updated automatically every 24 hours with live health-checks and latency benchmarks.*
 
