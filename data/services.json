@@ -75,7 +75,7 @@
     "name": "Fly.io",
     "url": "https://fly.io",
     "referral_url": "https://fly.io",
-    "free_tier": "Up to 3 shared-cpu-1x 256MB VMs + 3GB persistent volumes free",
+    "free_tier": "$5 of usage every month, up to 3 VMs",
     "cc_required": true,
     "check_url": "https://fly.io",
     "health": {
