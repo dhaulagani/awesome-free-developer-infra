@@ -44,7 +44,7 @@ This repository runs an **autonomous verification engine** that actively tests e
 | [Railway](https://railway.com?referralCode=wSgkHD) | $5/mo Free Execution Credit + 512MB RAM containers | ✅ Yes | ![Online](https://img.shields.io/badge/Status-Online-3fb950?style=flat-square) `⚡ 427ms` | [**Get Free Tier ↗**](https://railway.com?referralCode=wSgkHD) |
 | [Render](https://render.com) | Free Web Services (512MB RAM) + Free Static Sites with SSL | ✅ Yes | ![Online](https://img.shields.io/badge/Status-Online-3fb950?style=flat-square) `⚡ 795ms` | [**Get Free Tier ↗**](https://render.com) |
 | [Koyeb](https://www.koyeb.com) | 2 Free Nano Services (512MB RAM, 0.1 vCPU, 5.5GB SSD) permanently free | ✅ Yes | ![Online](https://img.shields.io/badge/Status-Online-3fb950?style=flat-square) `⚡ 316ms` | [**Get Free Tier ↗**](https://www.koyeb.com) |
-| [Fly.io](https://fly.io) | $5 of usage every month, up to 3 VMs | ⚠️ CC Req. | ![Online](https://img.shields.io/badge/Status-Online-3fb950?style=flat-square) `⚡ 140ms` | [**Get Free Tier ↗**](https://fly.io) |
+| [Fly.io](https://fly.io) | $5 of usage every month, up to 3 VMs. If usage exceeds $5 in a month, the organization automatically moves to the Developer plan and the whole month's usage is billed at standard rates from the first cent. | ⚠️ CC Req. | ![Online](https://img.shields.io/badge/Status-Online-3fb950?style=flat-square) `⚡ 140ms` | [**Get Free Tier ↗**](https://fly.io) |
 
 ## AI Inference & LLM APIs
 
